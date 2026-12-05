@@ -1,17 +1,13 @@
 # Leo Hub
 
 One page that links to every Leo notebook and app. Live at
-**https://leojai23.github.io/leo-hub/**
+**https://jeyamb.github.io/leo-hub/**
 
 | App | Link |
 | --- | --- |
-| MBA Study Notebook | https://leojai23.github.io/mba-notebook-pwa/ |
-| Leo Interview Notebook | https://leojai23.github.io/leo-interview-notebook-pwa/ |
-| Philips C++ Prep | https://leojai23.github.io/leo-philips-prep-pwa/ |
-| Electronics Study Notebook | https://leojai23.github.io/electronics-notebook/ |
-| Leo-Health — Satvic Reference | https://leojai23.github.io/leo-health/ |
-| Leo Healing Study Companion | https://leojai23.github.io/leo-healing-study-companion/ |
-| Leo-Finance | https://leojai23.github.io/leo-finance-pwa/ |
+| MBA Study Notebook | https://jeyamb.github.io/mba-notebook-pwa/ |
+| MBA Study Guide | https://jeyamb.github.io/mba-study-guide/ |
+| Electronics Study Notebook | https://jeyamb.github.io/electronics-notebook/ |
 
 ## Files
 
