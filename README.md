@@ -5,8 +5,8 @@ One page that links to every Leo notebook and app. Live at
 
 | App | Link |
 | --- | --- |
-| MBA Study Notebook | https://jeyamb.github.io/mba-notebook-pwa/ |
-| MBA Study Guide | https://jeyamb.github.io/mba-study-guide/ |
+| MBA Study Notebook | https://jeyamb.github.io/MBA/mba-notebook-pwa/ |
+| MBA Study Guide | https://jeyamb.github.io/MBA/mba-study-guide/ |
 | Electronics Study Notebook | https://jeyamb.github.io/electronics-notebook/ |
 
 ## Files
